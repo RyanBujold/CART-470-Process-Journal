@@ -10,6 +10,7 @@
 * [Week 8](#week-8)
 * [Week 9](#week-9)
 * [Week 10](#week-10)
+* [Week 11](#week-11)
 
 ##  Week 2
 ### Preparing for the meeting with client
@@ -62,6 +63,10 @@ This week, I was able to get both the player controller and the interactions fin
 ## Week 10
 ### Nearing completion
 The [Godot][godot] project is going very well. We now have all our work merged onto main and functioning properly. From this point on, we are nearing the end of our project. With the interactions framework working properly, we now just have to apply it to the 'Shooting the Indian act'. I do think that it might be a bit more difficult to work on. Because instead of us working on separate components, we might all be working on the shooting functionality. I'm sure we will figures something out, because thus far, we have been doing very well with staying on pace. I feel like Nadia is especially going the extra mile. Not only heading the [Unreal][unreal] build but also making [Blender][blender] models for both projects to use. Jeremy has also been a great help for navigating the [Godot][godot] landscape. Bea has been doing great work with documentation and Alex helps with keeping our client up to date. Speaking of communications, we do need to have a few more things clarified for the final presentation or features they want by next meeting. Overall, everyone is doing great work and I feel the final product will turn out well.
+
+## Week 11
+### Almost final prototype
+With everyone's contributions, we are were able to get a working prototype of the 'shooting the indian act' functionality in [Godot][godot]. Jeremy was able to make something on top of my interaction implementation and it all works really well. That being said, at this point in the project, there really hasn't been much for me to work on. Normally I would feel like I'm slaking off, but I'm trying to treat this more as being "ahead of schedule". Because there really wasn't more I could help with that wouldn't just be arbitrarily splitting up something that could be done by one person in an afternoon. Although part of me wishes I had more ways to get involved with the project more.
 
 [abtec]: https://abtec.org/
 [second-life]: https://secondlife.com/
