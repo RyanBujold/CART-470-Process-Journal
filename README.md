@@ -11,6 +11,7 @@
 * [Week 9](#week-9)
 * [Week 10](#week-10)
 * [Week 11](#week-11)
+* [Week 12](#week-12)
 
 ##  Week 2
 ### Preparing for the meeting with client
@@ -67,6 +68,13 @@ The [Godot][godot] project is going very well. We now have all our work merged o
 ## Week 11
 ### Almost final prototype
 With everyone's contributions, we are were able to get a working prototype of the 'shooting the indian act' functionality in [Godot][godot]. Jeremy was able to make something on top of my interaction implementation and it all works really well. That being said, at this point in the project, there really hasn't been much for me to work on. Normally I would feel like I'm slaking off, but I'm trying to treat this more as being "ahead of schedule". Because there really wasn't more I could help with that wouldn't just be arbitrarily splitting up something that could be done by one person in an afternoon. Although part of me wishes I had more ways to get involved with the project more.
+
+## Week 12
+### Finishing Touches
+For our meeting with [Abtec][abtec] last week, we presented our progress with the project. At this point, both the VR and Web prototype are far along. One of our main concerns was making sure if there was any style guide or visual changes we needed to make to the project. [Skawennati][ska] clarified that they wanted us to focus more on the functionality of the prototype for the final stretch. Otherwise, [Abtec][abtec] is very happy with what we've made and is excited to see the final demonstration. 
+To prepare, the last touches we focused on was documentation and some extra polish. I decided to make a small addition to the Web project, by adding a model viewer. This would allow participants of the gallery to view items on display more up close by rotating them around. I thought of the idea because it seems that once we hand off the project to [Abtec][abtec], as a research group, they would be experimenting with the tools we provide them. Therefore, I wanted to add something that could show what is possible within the engine and how our flexible code can be iterated on or modified. 
+Now that this project is coming to a close, I think we did a good job. Everything worked smoothly and we all had our tasks. I also think all of our roles suited our strengths well and we had a well rounded group. I'm also not much of a talker/presenter, so having a teammates that could cover that definitely gave me some comfort. I can only hope that all my future group endeavours go this smoothly. 
+[Abtec][abtec] is also going to be loosely keeping in touch with us. Just in case they have any questions regarding how the project works that isn't covered in the documentation we provide them.
 
 [abtec]: https://abtec.org/
 [second-life]: https://secondlife.com/
